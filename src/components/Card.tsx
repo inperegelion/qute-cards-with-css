@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card as CardType } from '../services/CardsStorage';
+import type { Card as CardType } from '../services/CardsStorage';
 
 interface CardProps {
   card: CardType;
